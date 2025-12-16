@@ -1,0 +1,43 @@
+p{
+    border: 3px solid red;
+    border-radius: 7px;
+}
+h1{
+    border: 3px dotted blue;
+}
+.div{
+    margin: 60px;
+    
+}
+
+table{
+    background-color: lightgray;
+    color: blue;
+    border-collapse: collapse;
+    /* border-collapse: separate; */
+    text-align: center;
+    width: 500px;
+    border: 2px solid red;
+    /* border-spacing: 10px; */
+}
+table caption{
+    color: black;
+    margin: 10px;
+    font-weight: 600;
+}
+
+th{
+    background-color: lightgreen;
+    border: 1px solid black;
+    color: red;
+    padding: 15px;
+}
+
+td{
+    border: 1px solid black;
+    padding: 15px;
+}
+
+tr:hover{
+    background-color: lightblue;
+}
